@@ -6,10 +6,9 @@ public class ProxyJobExecutor implements JobExecutorInterface{
     }
     @Override
     public void ExecuteStrategy(Job job, User user) {
-        if (!User.hasPermission(job job)) {
+        if (!User.hasPermission(job.getName())) {
             throw new SecurityException("User " + user.getName() + " is not allowed to execute job " + job.getName());
         }
-
         System.out.println("Job " + job.getName() + " started by " + user.getName());
 
         long startTime = System.currentTimeMillis();

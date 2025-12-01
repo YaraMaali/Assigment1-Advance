@@ -2,7 +2,7 @@ import java.util.*;
 
 public class User {
     private final String name;
-    private final List<String> permissions; // naive permission labels
+    private static  List<String> permissions=null; // naive permission labels
 
     public User(String name, List<String> permissions) {
         this.name = name;

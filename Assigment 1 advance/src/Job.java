@@ -19,7 +19,8 @@ public class Job {
     public User getRequestedBy() { return requestedBy;
 
 }
-public enum JobType {
+
+    public enum JobType {
         Email,Data_Processing,Report;
 }
 

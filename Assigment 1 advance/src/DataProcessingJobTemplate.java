@@ -20,7 +20,9 @@ public class DataProcessingJobTemplate implements JobPrototype{
     @Override
     public Job cloneJob() {
         String id = "Data=>"+ System.currentTimeMillis();
-        return new Job(id,Job.JobType.Data_Processing, name, config);
+        return new Job(id, Job.JobType.Email, name, config) {
+
+        };
     }
     @Override
     public String GetJobType() {

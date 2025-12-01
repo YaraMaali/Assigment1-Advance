@@ -20,11 +20,13 @@ public class EmailJobTemplate implements JobPrototype{
     @Override
     public Job cloneJob() {
         String id = "Email=>"+ System.currentTimeMillis();
-        return new Job(id, Job.JobType.Email, name, config);
-    }
+        return new Job(id, Job.JobType.Email, name, config);}
+           
+    
 
     @Override
     public String GetJobType() {
         return "Email";
     }
+
 }
